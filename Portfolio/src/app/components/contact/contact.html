@@ -23,9 +23,11 @@
             [placeholder]="'contact.namePlaceholder' | translate"
             [attr.aria-label]="'contact.namePlaceholder' | translate"
           />
-          @if (isInvalid('name')) {
-            <span class="contact__error">{{ 'contact.nameError' | translate }}</span>
-          }
+          <span class="contact__error">
+            @if (isInvalid('name')) {
+              {{ 'contact.nameError' | translate }}
+            }
+          </span>
         </div>
 
         <div class="contact__field">
@@ -35,9 +37,11 @@
             [placeholder]="'contact.emailPlaceholder' | translate"
             [attr.aria-label]="'contact.emailPlaceholder' | translate"
           />
-          @if (isInvalid('email')) {
-            <span class="contact__error">{{ 'contact.emailError' | translate }}</span>
-          }
+          <span class="contact__error">
+            @if (isInvalid('email')) {
+              {{ 'contact.emailError' | translate }}
+            }
+          </span>
         </div>
 
         <div class="contact__field">
@@ -47,9 +51,11 @@
             [attr.aria-label]="'contact.messagePlaceholder' | translate"
             rows="6"
           ></textarea>
-          @if (isInvalid('message')) {
-            <span class="contact__error">{{ 'contact.messageError' | translate }}</span>
-          }
+          <span class="contact__error">
+            @if (isInvalid('message')) {
+              {{ 'contact.messageError' | translate }}
+            }
+          </span>
         </div>
 
         <label class="contact__privacy">
@@ -60,9 +66,11 @@
             {{ 'contact.privacyAfter' | translate }}
           </span>
         </label>
-        @if (isInvalid('privacy')) {
-          <span class="contact__error">{{ 'contact.privacyError' | translate }}</span>
-        }
+        <span class="contact__error">
+          @if (isInvalid('privacy')) {
+            {{ 'contact.privacyError' | translate }}
+          }
+        </span>
 
         <button
           type="submit"
@@ -72,16 +80,19 @@
           {{ (status() === 'sending' ? 'contact.sending' : 'contact.send') | translate }}
         </button>
 
-        @if (status() === 'success') {
-          <p class="contact__feedback contact__feedback--success">
+        <p
+          class="contact__feedback"
+          [class.contact__feedback--success]="status() === 'success'"
+          [class.contact__feedback--error]="status() === 'error'"
+          aria-live="polite"
+        >
+          @if (status() === 'success') {
             {{ 'contact.success' | translate }}
-          </p>
-        }
-        @if (status() === 'error') {
-          <p class="contact__feedback contact__feedback--error">
+          }
+          @if (status() === 'error') {
             {{ 'contact.error' | translate }}
-          </p>
-        }
+          }
+        </p>
       </form>
     </div>
   </div>

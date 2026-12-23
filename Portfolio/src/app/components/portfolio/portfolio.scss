@@ -133,16 +133,10 @@
     color: #fff;
     font-size: 1rem;
     text-decoration: none;
-    transition:
-      transform 0.2s ease,
-      scale 0.2s ease;
-
-    &:hover {
-      scale: 1.1;
-    }
+    --hover-color: var(--color-primary-1);
 
     &--live {
-      background-color: var(--color-primary-2);
+      --btn-color: var(--color-primary-2);
     }
 
     &--github {

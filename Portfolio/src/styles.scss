@@ -76,6 +76,19 @@ html {
   scrollbar-gutter: stable;
 }
 
+.btn-hover {
+  background-color: var(--btn-color, transparent);
+  transition:
+    scale 0.2s ease,
+    background-color 0.2s ease;
+
+  &:hover,
+  &:focus-visible {
+    scale: 1.05;
+    background-color: var(--hover-color);
+  }
+}
+
 .legal-page {
   padding-block: 2rem 4rem;
   color: #fff;

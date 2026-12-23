@@ -66,7 +66,7 @@
 
         <button
           type="submit"
-          class="contact__submit"
+          class="contact__submit btn-hover"
           [disabled]="form.invalid || status() === 'sending'"
         >
           {{ (status() === 'sending' ? 'contact.sending' : 'contact.send') | translate }}

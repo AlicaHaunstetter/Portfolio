@@ -70,7 +70,7 @@
         writing-mode: vertical-rl;
         rotate: 180deg;
         color: #fff;
-        font-size: calc(var(--name-size) * 0.6);
+        font-size: calc(var(--name-size) * 0.65);
         letter-spacing: 0.1em;
         white-space: nowrap;
       }
@@ -85,7 +85,8 @@
 
       .text-right-second-line {
         color: var(--color-primary-2);
-        font-size: calc(var(--name-size) * 0.6);
+        font-size: calc(var(--name-size) * 0.75);
+        white-space: nowrap;
         font-weight: 700;
         line-height: 1.1;
         letter-spacing: 0.05em;
@@ -98,22 +99,16 @@
       padding: 0.75rem 2rem;
       border: none;
       border-radius: 6px;
-      background-color: var(--color-primary-1);
+      --btn-color: var(--color-primary-1);
       color: white;
       cursor: pointer;
       text-decoration: none;
-      transition:
-        transform 0.2s ease,
-        scale 0.2s ease;
-
-      &:hover {
-        scale: 1.1;
-      }
+      --hover-color: var(--color-primary-2);
     }
   }
 }
 
-a {
+.social-row a {
   transition:
     transform 0.2s ease,
     scale 0.2s ease;

@@ -1,4 +1,4 @@
-import { Component, computed, signal } from '@angular/core';
+import { Component, signal } from '@angular/core';
 import { TranslatePipe } from '@ngx-translate/core';
 import { BackgroundBlob } from '../blob/blob';
 
@@ -38,7 +38,6 @@ export class Testimonials {
   ];
 
   currentIndex = signal(0);
-  current = computed(() => this.testimonials[this.currentIndex()]);
 
   /** Shows the next testimonial, wrapping around to the first. */
   next(): void {

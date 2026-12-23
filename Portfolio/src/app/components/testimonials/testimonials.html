@@ -1,22 +1,28 @@
 <section class="testimonials">
   <app-blob color="green" [seed]="34" [duration]="17" class="testimonials__blob" />
   <div class="testimonials__content content-wrapper">
-    @for (t of [current()]; track t.author) {
-      <div class="testimonials__slide" animate.enter="testimonials__slide--enter">
-        <article class="testimonials__card" aria-live="polite">
-          <span class="testimonials__quote" aria-hidden="true"></span>
-          <p class="testimonials__text">{{ t.text | translate }}</p>
-          <div class="testimonials__author">
-            <span class="testimonials__line"></span>
-            <span>{{ t.author }} - {{ t.role | translate }}</span>
-          </div>
-        </article>
+    <div class="testimonials__slides" aria-live="polite">
+      @for (t of testimonials; track t.author; let i = $index) {
+        <div
+          class="testimonials__slide"
+          [class.testimonials__slide--active]="i === currentIndex()"
+          [attr.aria-hidden]="i !== currentIndex()"
+        >
+          <article class="testimonials__card">
+            <span class="testimonials__quote" aria-hidden="true"></span>
+            <p class="testimonials__text">{{ t.text | translate }}</p>
+            <div class="testimonials__author">
+              <span class="testimonials__line"></span>
+              <span>{{ t.author }} - {{ t.role | translate }}</span>
+            </div>
+          </article>
 
-        <div class="testimonials__photo">
-          <img [src]="t.image" [alt]="t.author" />
+          <div class="testimonials__photo">
+            <img [src]="t.image" [alt]="t.author" />
+          </div>
         </div>
-      </div>
-    }
+      }
+    </div>
 
     <nav class="testimonials__nav" [attr.aria-label]="'testimonials.navLabel' | translate">
       <button

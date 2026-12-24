@@ -30,7 +30,8 @@
     "headlineAfter": "?",
     "outro": "Just let me know! If your team works with other technologies, I'll get up to speed quickly and stay flexible.",
     "cta": "Get in touch",
-    "learning": "Continually learning"
+    "learning": "Continually learning",
+    "interest": "I have a special interest in learning"
   },
   "portfolio": {
     "intro": "Selected web projects built with Angular, TypeScript and JavaScript. Click around and see my work in action.",

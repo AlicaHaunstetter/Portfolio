@@ -6,6 +6,15 @@
         <li class="skills__item" [class.skills__item--highlight]="$last">
           <img [src]="'/myicons/Logos/' + skill.icon" [alt]="skill.name" />
           <span>{{ skill.name | translate }}</span>
+          @if ($last) {
+            <div class="skills__bubble">
+              <p>{{ 'skills.interest' | translate }}</p>
+              <div class="skills__bubble-items">
+                <strong>Python</strong>
+                <strong>Mobile Apps</strong>
+              </div>
+            </div>
+          }
         </li>
       }
     </ul>

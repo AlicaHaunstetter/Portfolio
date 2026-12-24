@@ -182,7 +182,33 @@
   }
 }
 
+@media (min-width: 500px) {
+  .hero-row .profile-picture__blob {
+    width: 70%;
+
+    &--purple {
+      left: 0%;
+    }
+
+    &--green {
+      left: 30%;
+    }
+  }
+}
+
 @media (min-width: 768px) {
+  .hero-row .profile-picture__blob {
+    width: 40%;
+
+    &--purple {
+      left: 25%;
+    }
+
+    &--green {
+      left: 38%;
+    }
+  }
+
   .social-row {
     gap: 1rem;
 

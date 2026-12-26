@@ -21,7 +21,7 @@ export class Portfolio {
   projects: Project[] = [
     {
       name: 'Join',
-      skills: ['Angular', 'TypeScript', 'HTML', 'CSS', 'Firebase'],
+      skills: ['Angular', 'TypeScript', 'HTML', 'CSS', 'Supabase'],
       description: 'portfolio.projects.join',
       image: '/img/JOIN.png',
       liveUrl: '#',
@@ -37,7 +37,7 @@ export class Portfolio {
     },
     {
       name: 'DA Bubble',
-      skills: ['Angular', 'TypeScript', 'Firebase'],
+      skills: ['Angular', 'TypeScript', 'Supabase'],
       description: 'portfolio.projects.daBubble',
       image: '/img/BUBBLE.png',
       liveUrl: '#',

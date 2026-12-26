@@ -17,7 +17,7 @@ export class Contact {
   private fb = inject(FormBuilder);
   private http = inject(HttpClient);
 
-  private readonly endpoint = 'https://alica-haunstetter.de/sendMail.php';
+  private readonly endpoint = '/sendMail.php';
 
   status = signal<SendStatus>('idle');
 

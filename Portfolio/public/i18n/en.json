@@ -24,7 +24,7 @@
   },
   "skills": {
     "title": "My skills",
-    "intro": "From HTML, CSS/SCSS and JavaScript to TypeScript, Angular, REST APIs, Firebase and Scrum – this is my toolkit for modern web applications.",
+    "intro": "From HTML, CSS/SCSS and JavaScript to TypeScript, Angular, REST APIs, Supabase and Scrum – this is my toolkit for modern web applications.",
     "headlineBefore": "Looking for",
     "headlineAccent": "another skill",
     "headlineAfter": "?",
@@ -38,9 +38,9 @@
     "liveTest": "Live test",
     "github": "GitHub",
     "projects": {
-      "join": "Kanban task manager built with Angular and Firebase: create and organize tasks via drag and drop, assign users and categories.",
+      "join": "Kanban task manager built with Angular and Supabase: create and organize tasks via drag and drop, assign users and categories.",
       "wickedWoods": "Browser jump-and-run game built with object-oriented JavaScript. Help the little witch survive the wicked woods by collecting potions and fending off dark creatures.",
-      "daBubble": "Real-time chat app inspired by Slack, built with Angular and Firebase – featuring channels, direct messages and an intuitive interface."
+      "daBubble": "Real-time chat app inspired by Slack, built with Angular and Supabase – featuring channels, direct messages and an intuitive interface."
     }
   },
   "testimonials": {
